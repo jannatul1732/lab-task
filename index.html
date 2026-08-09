@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sample HTML Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background: #007acc;
+      color: white;
+      padding: 20px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+    section {
+      background: white;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    button {
+      background: #007acc;
+      color: white;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #005fa3;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to HTML</h1>
+    <p>This is a simple starter page.</p>
+  </header>
+  <section>
+    <h2>Example Content</h2>
+    <p>This page includes basic HTML structure, CSS styling, and a small JavaScript interaction below.</p>
+    <button id="showMessage">Click me</button>
+    <p id="message"></p>
+  </section>
+
+  <script>
+    document.getElementById('showMessage').addEventListener('click', function() {
+      document.getElementById('message').textContent = 'Hello! This is HTML with JavaScript.';
+    });
+  </script>
+</body>
+</html>
